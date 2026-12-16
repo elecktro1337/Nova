@@ -1,0 +1,21 @@
+# Local tools and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Original backups and server configuration
+.env
+.env.*
+*.zip
+*.sql
+*.log
+*.pem
+*.key
+vendor/
+config.php
+steal.php
+app/backend/
+app/frontend/dashboard/
+assets/upload/history/
+assets/upload/projects/
