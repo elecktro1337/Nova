@@ -1,25 +1,25 @@
 # Nova
 
-Публичная архивная версия личной визитки Никиты Шиховцева (`elecktro1337`) за 2022 год. Главная страница сохраняет оформление на AdminLTE 3, карточку профиля, разделы навыков и проектов и хронологию портфолио.
+A public archive of Nikita Shikhovtsev's (`elecktro1337`) personal website from 2022. The home page preserves the AdminLTE 3 layout, profile card, skills and projects sections, and portfolio timeline.
 
-## Скриншот
+## Screenshot
 
-![Статическая версия Nova с карточкой профиля, проектами и портфолио](docs/screenshot.png)
+![Static version of Nova showing the profile card, projects, and portfolio](docs/screenshot.png)
 
-[Исторический снимок Nova из версии июля 2024 года](https://elecktro1337.me/ru/versions/2024/nova).
+[Historical screenshot of the July 2024 version of Nova](https://elecktro1337.me/en/versions/2024/nova).
 
-## Просмотр
+## Preview
 
-Откройте `index.html` в браузере или запустите любой статический сервер из корня репозитория.
+Open `index.html` in a browser or run a static file server from the repository root.
 
 ```bash
 python -m http.server 8000
 ```
 
-Страница будет доступна по адресу `http://localhost:8000`. Таблицы стилей и шрифты находятся в репозитории.
+Visit `http://localhost:8000`. The stylesheets and fonts are included in the repository.
 
-## Источник
+## Source
 
-Оригинал был PHP-сайтом с данными в базе. Базы в архиве нет, поэтому публичная страница собрана по исходной вёрстке, а профиль, проекты и примеры работ дополнены по материалам [Nomad](https://github.com/elecktro1337/Nomad). Для публикации убраны серверные конфигурации, личный кабинет, интеграции и архивные загрузки. У фотографии удалены метаданные.
+The original PHP site stored its content in a database. Since the archive had no database, the public page was assembled from the original layout, with profile details, projects, and work examples drawn from [Nomad](https://github.com/elecktro1337/Nomad).
 
-Сведения о лицензиях стилей и шрифтов находятся в каталоге [`licenses/`](licenses/).
+The public copy omits server configuration, the private dashboard, integrations, and archived uploads. The profile photo's metadata was removed. License notices for the stylesheets and fonts are in [`licenses/`](licenses/).
